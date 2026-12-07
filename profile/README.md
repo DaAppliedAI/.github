@@ -6,8 +6,8 @@ Keeping the knowledge and tools for applying AI open to everyone, regardless of 
 
 We publish investigations, research papers, evaluations and software that others can examine, reproduce and build upon.
 
-[Research and publications](https://www.dawlad.ai/research) · [About the lab](https://www.dawlad.ai/about) · [Research series](https://www.dawlad.ai/research-series) · [Aly Dawlad](https://www.dawlad.ai/people/aly-dawlad)
+[Research and publications](https://www.daappliedai.org/research) · [About the lab](https://www.daappliedai.org/about) · [Research series](https://www.daappliedai.org/research-series) · [Aly Dawlad](https://www.daappliedai.org/people/aly-dawlad)
 
 Da Applied AI Lab is run by Dawlad AI Inc.
 
-Current public identity: [dawlad.ai/identity.json](https://www.dawlad.ai/identity.json).
+Current public identity: [daappliedai/identity.json](https://www.daappliedai.org/identity.json).

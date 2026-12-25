@@ -1,4 +1,8 @@
-# Da Applied AI Lab
+<h1>
+  <a href="https://daappliedai.org/research">
+    <img src="https://raw.githubusercontent.com/DaAppliedAI/.github/main/profile/da-applied-ai-lab.png" width="1692" alt="Da Applied AI Lab. What one team learns, the next can build on.">
+  </a>
+</h1>
 
 Da Applied AI Lab conducts open research into how artificial intelligence can be applied in practice across engineering, management and economics.
 
